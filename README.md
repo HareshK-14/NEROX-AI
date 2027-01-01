@@ -1,7 +1,7 @@
 <div align="center"> 
  
   <img src="assets/banner.png" alt="NEROX AI Banner" width="100%" />
-
+ 
   <br />
   <br />
 
