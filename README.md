@@ -6,7 +6,7 @@
   <br />
 
   ### 🎓 One platform where students, campus operations, and AI work together
-  **Autonomous Campus Intelligence & Placement Operating System**
+  **Autonomous Campus Intelligence & Placement Operating System** 
 
   <br />
 
